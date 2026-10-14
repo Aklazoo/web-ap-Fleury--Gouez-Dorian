@@ -3,6 +3,15 @@ body {
     color: darkslategray;
 }
 
+li {
+    margin-bottom: 4px;
+    color: black;
+}
+
+#race-vedette {
+    color: purple;
+}
+
 em {
     color: darkorange;
     style: italic;
