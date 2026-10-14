@@ -3,6 +3,11 @@ body {
     color: darkslategray;
 }
 
+em {
+    color: darkorange;
+    style: italic;
+}
+
 h1 {
     color: steelblue;
 }
@@ -18,4 +23,9 @@ li {
 .recommandee {
     font-weight: bold;
     color: seagreen;
+}
+
+.deconseillee {
+    font-weight: bold;
+    color: indianred;
 }
