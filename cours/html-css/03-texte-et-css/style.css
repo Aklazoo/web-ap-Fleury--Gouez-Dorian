@@ -9,7 +9,7 @@ li {
 }
 
 #race-vedette {
-    color: purple;
+    color: rgb(0, 109, 128);
 }
 
 em {
@@ -37,4 +37,14 @@ li {
 .deconseillee {
     font-weight: bold;
     color: indianred;
+}
+
+#grande-taille {
+    font-size: 1.5em;
+    color: darkslateblue;
+}
+
+.recommandee {
+    font-weight: bold;
+    color: rgb(255, 0, 179);
 }
