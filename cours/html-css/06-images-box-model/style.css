@@ -82,3 +82,18 @@ figcaption {
     font-style: italic;
     margin-top: 4px;
 }
+
+#figure2 {
+    border: 2px solid rgb(255, 0, 140);
+    padding: 8px;
+    margin: 16px 0;
+}
+
+img {
+    width: 300px;
+}
+
+figcaption {
+    font-style: italic;
+    margin-top: 4px;
+}
