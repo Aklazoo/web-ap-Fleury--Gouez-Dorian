@@ -1,3 +1,14 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les félins domestiques</title>
+    <!-- Vérifie que ce nom correspond EXACTEMENT à ton fichier CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
 <body>
     <header>
         <nav>
@@ -21,7 +32,7 @@
 
         <section>
             <h2>Quelques races courantes</h2>
-            <ul>
+            <ul class="races-courantes">
                 <li id="race-vedette" class="recommandee">Européen</li>
                 <li>Maine Coon</li>
                 <li>Siamois</li>
@@ -47,29 +58,30 @@
             </ol>
         </section>
 
-        <div class="colonnes"></div>
+        <div class="colonnes">
+            <article>
+                <h2>Témoignage : l'adoption de Mimi</h2>
+                <p>Une famille de Rennes a adopté un Européen de deux ans en 2025. Six mois plus tard, elle témoigne : «
+                    Mimi s'est adaptée en quelques jours à peine, et fait maintenant partie de la famille. »</p>
+            </article>
 
-        <article>
-            <h2>Témoignage : l'adoption de Mimi</h2>
-            <p>Une famille de Rennes a adopté un Européen de deux ans en 2025. Six mois plus tard, elle témoigne : «
-                Mimi s'est adaptée en quelques jours à peine, et fait maintenant partie de la famille. »</p>
-        </article>
+            <aside>
+                <h2>Le saviez-vous ?</h2>
+                <p>Un chat passe en moyenne <strong>quinze heures par jour</strong> à dormir, soit largement plus de la
+                    moitié de sa vie.</p>
+            </aside>
 
-        <aside>
-            <h2>Le saviez-vous ?</h2>
-            <p>Un chat passe en moyenne <strong>quinze heures par jour</strong> à dormir, soit largement plus de la
-                moitié de sa vie.</p>
-        </aside>
-
-        <aside>
-            <h2>Le saviez-vous ?</h2>
-            <p> Les chats orange ont plus tendance a être atteint de <strong>déficience mental</strong> </p>
-        </aside>
+            <aside>
+                <h2>Le saviez-vous ?</h2>
+                <p>Environ <strong>quatre chats roux sur cinq</strong> sont des mâles, car le gène de la couleur rousse
+                    est porté par le chromosome X.</p>
+            </aside>
         </div>
-
     </main>
 
     <footer>
         <p>Page réalisée dans le cadre du BTS SIO.</p>
     </footer>
 </body>
+
+</html>

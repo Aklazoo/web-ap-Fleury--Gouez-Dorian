@@ -14,7 +14,7 @@ li {
 
 em {
     color: darkorange;
-    style: italic;
+    font-style: italic;
 }
 
 h1 {
@@ -23,10 +23,6 @@ h1 {
 
 h2 {
     color: teal;
-}
-
-li {
-    margin-bottom: 4px;
 }
 
 .recommandee {
@@ -45,13 +41,6 @@ li {
 }
 
 nav ul {
-    display: flex;
-    gap: 16px;
-    list-style: none;
-    padding: 0;
-}
-
-nav li {
     display: flex;
     gap: 16px;
     list-style: none;
@@ -147,4 +136,10 @@ header {
 
 .colonnes aside {
     flex: 1;
+}
+
+/* Partie 11 - Exercice : races côte à côte */
+.races-courantes {
+    display: flex;
+    gap: 1rem;
 }
