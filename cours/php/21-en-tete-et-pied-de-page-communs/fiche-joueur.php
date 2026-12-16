@@ -20,3 +20,4 @@ include 'entete.php';
   <h1>Fiche du joueur</h1>
   <p><?php echo $message; ?></p>
 <?php include 'pied.php'; ?>
+<p><a href="exercice.php">Retour à la création de joueur</a></p>
