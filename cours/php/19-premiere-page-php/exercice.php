@@ -30,11 +30,9 @@ $scoreMoyen = $scoreSaison / $nombreDeMatchs;
     <?php
 date_default_timezone_set('Europe/Paris');
 
-// Listes des jours et des mois en français
 $jours = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
 $mois = ['', 'janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 
-// Récupération des numéros du jour et du mois actuels
 $nomJour = $jours[date('w')];
 $numJour = date('j');
 $nomMois = $mois[date('n')];
